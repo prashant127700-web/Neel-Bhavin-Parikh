@@ -1,0 +1,6 @@
+{
+  "name": "Bhavin & Co.",
+  "description": "Supreme digital command queue and workflow orchestrator for Bhavin & Co.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

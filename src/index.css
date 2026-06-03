@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Quicksand:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-syncopate: 'Syncopate', sans-serif;
+  --font-sans: 'Quicksand', sans-serif;
+}
+
+@layer utilities {
+  .bg-cyber-gradient {
+    background: linear-gradient(135deg, #050505 0%, #0c0a1a 50%, #050505 100%);
+  }
+
+  .text-neon-gradient {
+    background: linear-gradient(135deg, #00d2ff 0%, #9d50bb 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .border-glass {
+    border-color: rgba(255, 255, 255, 0.08);
+  }
+
+  .bg-glass {
+    background: rgba(255, 255, 255, 0.02);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+  }
+
+  .shadow-neon-primary {
+    box-shadow: 0 0 20px rgba(0, 210, 255, 0.15);
+  }
+
+  .shadow-neon-danger {
+    box-shadow: 0 0 20px rgba(255, 63, 52, 0.25);
+  }
+
+  .shadow-neon-success {
+    box-shadow: 0 0 20px rgba(46, 204, 113, 0.25);
+  }
+}
+
+@keyframes blinker {
+  50% {
+    opacity: 0.3;
+  }
+}
+
+.animate-blink {
+  animation: blinker 1.2s infinite;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(5, 5, 5, 0.5);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
